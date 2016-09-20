@@ -1,5 +1,12 @@
-# Welcome to the My-First-Repository wiki!
+# The Learning Outcomes of Software Quality Assurance & Testing 💻 
 
-## A wee bit smaller!
+###There are many different learning outcomes of Software Quality Assurance and Testing. 💾 
 
-### And even smaller!
+- Articulate the concept of quality in software
+- Manage the software defect process
+- Devise and implement unit tests
+- Develop appropriate functional tests.
+- Utilize tools to automate the source code management process.
+- Develop software scalability testing model.
+- Implement project management methods.
+
